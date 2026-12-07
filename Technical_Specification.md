@@ -1,4 +1,4 @@
-# Technical Specification Document — Spotlight
+# Technical Specification Document - Spotlight
 
 **Team:** Shashwat Mishra, Rohan Shetty  
 **Advisor:** Dr. Hrishikesh Vinayak Bhide  
