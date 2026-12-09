@@ -213,7 +213,7 @@ Both draft and final presentation versions are preserved in editable PowerPoint 
 - [Final slide deck, PDF](Presentation/Spotlight_Presentation_Final.pdf) and [PPTX](Presentation/Spotlight_Presentation_Final.pptx).
 - [Speaker run sheet and proposed timing](Presentation/Run_Sheet.md).
 - [Advisor presentation feedback record](Presentation/Advisor_Feedback.md).
-- Recorded Presentation: [video]() (TODO)
+- [Recorded Presentation video](https://mailuc-my.sharepoint.com/:v:/g/personal/mishras8_mail_uc_edu/IQCc0iNvDvSIRoqamXJlln7BAUgDx1uGc0IXTfsyF95W_RY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=u59lUW)
 
 ## 7. Self-Assessment Essays
 
@@ -284,4 +284,4 @@ Hours are recorded in the individual design notebooks and supported by the [comm
 | Requirements and Test Plan | Initial | Nov 18, 2026 | User stories and technical specification |
 | Technical Specification | Updated | Dec 7, 2026 | Requirements and D0–D2 |
 | Presentation | Draft and Final | Dec 7, 2026 | Design documentation |
-| Final Design Report (README) | Final | Dec 7, 2026 | All design documents |
+| Final Design Report (README) | Final | Dec 9, 2026 | All design documents |
